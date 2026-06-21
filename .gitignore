@@ -1,12 +1,8 @@
-# Certbot secrets
-certbot/conf/accounts/
-certbot/conf/archive/
 certbot/conf/live/
+certbot/conf/archive/
+certbot/conf/renewal/
 
-# Private keys and certificates
 *.pem
 *.key
-*.csr
 
-# Logs
-*.log
+nginx/.htpasswd
