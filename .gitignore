@@ -1,0 +1,12 @@
+# Certbot secrets
+certbot/conf/accounts/
+certbot/conf/archive/
+certbot/conf/live/
+
+# Private keys and certificates
+*.pem
+*.key
+*.csr
+
+# Logs
+*.log
